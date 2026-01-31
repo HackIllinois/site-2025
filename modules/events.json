@@ -1,0 +1,670 @@
+[
+    {
+        "id": "a048f3e168d10a7f730c8f22d51e60f8",
+        "isStaff": false,
+        "name": "The Labyrinth",
+        "description": "Some paths lead to fortune, others to dead ends. Finish your quests, and claim what fate sends. hackillinois.org/labyrinth",
+        "startTime": 1740776400,
+        "endTime": 1740783600,
+        "eventType": "MINIEVENT",
+        "exp": 1740785400,
+        "locations": [
+            {
+                "description": "Siebel Basement, 1st and 2nd Floor",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "",
+        "sponsor": "",
+        "points": 150,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": false,
+        "isPro": false
+    },
+    {
+        "id": "576a46f1bfcc1a5c3842ae582b5ac822",
+        "isStaff": false,
+        "name": "Agora",
+        "description": "The Agora calls with games and lore. Meet, compete, and earn your score!",
+        "startTime": 1740875400,
+        "endTime": 1740882600,
+        "eventType": "MINIEVENT",
+        "exp": 1740884400,
+        "locations": [
+            {
+                "description": "Siebel 1st Floor",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor1.png",
+        "sponsor": "",
+        "points": 200,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": false,
+        "isPro": false
+    },
+    {
+        "id": "358f9399c33febb30cd9031dfaba60ec",
+        "isStaff": false,
+        "name": "RSO Expo",
+        "description": "The Expo awaits with RSOs galore, forge new paths and so much more!",
+        "startTime": 1740790800,
+        "endTime": 1740796200,
+        "eventType": "OTHER",
+        "exp": 1740798000,
+        "locations": [
+            {
+                "description": "Siebel 1st Floor Atrium",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor1.png",
+        "sponsor": "",
+        "points": 160,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": false,
+        "isPro": false
+    },
+    {
+        "id": "62ce8428d4b5134d8d20e18ef6c92650",
+        "isStaff": false,
+        "name": "Company Expo",
+        "description": "Where companies gather, fortunes unfold. Step forth, be seen, let futures be told!",
+        "startTime": 1740776400,
+        "endTime": 1740783600,
+        "eventType": "OTHER",
+        "exp": 1740785400,
+        "locations": [
+            {
+                "description": "Siebel Atrium (1st Floor)",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor1.png",
+        "sponsor": "",
+        "points": 100,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": false,
+        "isPro": false
+    },
+    {
+        "id": "aa5fe4267a46ec2cc2231ca9f60f40d6",
+        "isStaff": false,
+        "name": "Official Check-in",
+        "description": "Please install the HackIllinois mobile app and sign in with your Github account before arriving. Note that Check-in is required to submit a project and be eligible for prizes!",
+        "startTime": 1740774600,
+        "endTime": 1740783600,
+        "eventType": "OTHER",
+        "exp": 0,
+        "locations": [
+            {
+                "description": "Siebel 1st Floor",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor1.svg",
+        "sponsor": "",
+        "points": 0,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": true,
+        "isPro": false
+    },
+    {
+        "id": "4d8a5612506b07618477f9074b2a24c2",
+        "isStaff": false,
+        "name": "Opening Ceremony",
+        "description": "Upon this mount, your journey starts, the trials ahead will test your arts.\nHear your quest, let myths ignite, pursue your prophecy by dawn\u2019s first light.",
+        "startTime": 1740783600,
+        "endTime": 1740787200,
+        "eventType": "OTHER",
+        "exp": 1740789000,
+        "locations": [
+            {
+                "description": "Siebel Room 1404",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor1.png",
+        "sponsor": "",
+        "points": 0,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": false,
+        "isPro": false
+    },
+    {
+        "id": "21d1b59d9e3df1a11508076d08ed64bc",
+        "isStaff": false,
+        "name": "Team Matching",
+        "description": "Lost but bold, you\u2019ve heard the call, find your allies and stand up tall.\nForge a team, let legends spark, rise as heroes\u2014leave your mark.",
+        "startTime": 1740787200,
+        "endTime": 1740790800,
+        "eventType": "MINIEVENT",
+        "exp": 1740792600,
+        "locations": [
+            {
+                "description": "Siebel Room 0216",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor0.png",
+        "sponsor": "",
+        "points": 0,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": false,
+        "isPro": false
+    },
+    {
+        "id": "8fb5e860a6c3618a949d20312865f934",
+        "isStaff": false,
+        "name": "Dinner",
+        "description": "Gather, feast, and take your rest. You\u2019ll need full hearts to face your quest.",
+        "startTime": 1740790800,
+        "endTime": 1740796200,
+        "eventType": "MEAL",
+        "exp": 0,
+        "locations": [
+            {
+                "description": "Siebel 2nd Floor Atrium",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor2.png",
+        "sponsor": "",
+        "points": 0,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": true,
+        "isPro": false
+    },
+    {
+        "id": "adfd7c8ac43c268f5f7d2de261cc28b2",
+        "isStaff": false,
+        "name": "Your Idea Will \u201cGo the Distance\u201d to HackOlympus: a Foundation for Project Success",
+        "description": "Join Discover to learn the key activities to generate a range of creative solutions for your HackIllinois path. At this workshop, you\u2019ll be able to foster innovation by exploring various possibilities and ensuring you're addressing user needs before committing to a single direction, ultimately leading to a better-designed and more successful product to help you reach HackOlympus! By the end of the session, your team will have a base of ideas to choose from and build upon, giving you a head start on your project ideation.",
+        "startTime": 1740792600,
+        "endTime": 1740796200,
+        "eventType": "SPEAKER",
+        "exp": 1740798000,
+        "locations": [
+            {
+                "description": "Siebel Room 0220",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor0.png",
+        "sponsor": "Discover",
+        "points": 75,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": false,
+        "isPro": false
+    },
+    {
+        "id": "7d4447407cfa3f9b0e1ef548b2dee29d",
+        "isStaff": false,
+        "name": "John Deere Track Introduction",
+        "description": "Join John Deere to learn more about what their track entails! After this workshop, attendees will be given one of the 5 types of autonomous vehicle kits on a first-come-first-server basis (RSVP form to be released soon). Note: this workshop is mandatory to attend if you wish to participate in John Deere\u2019s track.",
+        "startTime": 1740796200,
+        "endTime": 1740799800,
+        "eventType": "WORKSHOP",
+        "exp": 1740801600,
+        "locations": [
+            {
+                "description": "Siebel Room 1404",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor0.png",
+        "sponsor": "John Deere",
+        "points": 75,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": false,
+        "isPro": false
+    },
+    {
+        "id": "f9d1aea731297e3d2ac288a782797e30",
+        "isStaff": false,
+        "name": "Solana Track Introduction",
+        "description": "Join Solana to learn more about the track and expectations for the project! More details will be announced on the website. Note: it is highly recommended to attend this workshop if you\u2019re interested in Solana\u2019s track!",
+        "startTime": 1740796200,
+        "endTime": 1740799800,
+        "eventType": "WORKSHOP",
+        "exp": 1740801600,
+        "locations": [
+            {
+                "description": "Siebel Room 2405",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor2.png",
+        "sponsor": "Solana",
+        "points": 71,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": false,
+        "isPro": false
+    },
+    {
+        "id": "48b8c1d38692b7e8681d54de40a60e61",
+        "isStaff": false,
+        "name": "Project Ideation Session",
+        "description": "Lost on your quest? No need to despair, mentors and allies will help you prepare.\nForge your idea, let wisdom ignite, with guidance and skill, you\u2019ll craft it just right!",
+        "startTime": 1740799800,
+        "endTime": 1740803400,
+        "eventType": "QNA",
+        "exp": 1740805200,
+        "locations": [
+            {
+                "description": "Siebel Room 1302 & 1304",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor1.png",
+        "sponsor": "",
+        "points": 75,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": true,
+        "isPro": false
+    },
+    {
+        "id": "6d8d88cac918a33f235cee0911625732",
+        "isStaff": false,
+        "name": "Starting a Startup: From Idea to Exit",
+        "description": "Telora\u2019s workshop will guide you through every stage of launching a startup, from finding cofounders and identifying great ideas to building a first version and landing your first customers. Led by the founder who built and sold Willing (YC, Founders Fund, acquired by MetLife), this session will share everything you need to know to start a startup. Up to three teams will be selected as finalists for the $40,000 fellowship in Miami. (In collaboration with BuildIllinois)",
+        "startTime": 1740801600,
+        "endTime": 1740808800,
+        "eventType": "WORKSHOP",
+        "exp": 1740724200,
+        "locations": [
+            {
+                "description": "Siebel Room 2405",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor2.png",
+        "sponsor": "Telora",
+        "points": 75,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": false,
+        "isPro": false
+    },
+    {
+        "id": "8d2e98b301f1768bbfcaf2d9623c6a85",
+        "isStaff": false,
+        "name": "Movie and Game Night",
+        "description": "Rest your mind, take a break, heroes need time to escape.\nFilms and games, a joy in sight. Relax, recharge, and enjoy the night.",
+        "startTime": 1740805200,
+        "endTime": 1740812400,
+        "eventType": "MINIEVENT",
+        "exp": 1740814200,
+        "locations": [
+            {
+                "description": "Siebel Room 0216 & 0218",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor0.png",
+        "sponsor": "",
+        "points": 100,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": false,
+        "isPro": false
+    },
+    {
+        "id": "9e7a833f024f1a94eb7ea3751d479df9",
+        "isStaff": false,
+        "name": "Midnight Snacks",
+        "description": "The trials are long, the night is deep, grab a snack\u2014no time for sleep!",
+        "startTime": 1740808740,
+        "endTime": 1740812400,
+        "eventType": "MEAL",
+        "exp": 1740814200,
+        "locations": [
+            {
+                "description": "Siebel Atrium",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor1.png",
+        "sponsor": "",
+        "points": 0,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": true,
+        "isPro": false
+    },
+    {
+        "id": "e7a8602f7fa155ac16372eab68f1d47a",
+        "isStaff": false,
+        "name": "Lunch",
+        "description": "Gather, feast, and take your rest. You\u2019ll need full hearts to face your quest.",
+        "startTime": 1740850200,
+        "endTime": 1740855600,
+        "eventType": "MEAL",
+        "exp": 0,
+        "locations": [
+            {
+                "description": "Siebel 2nd Floor Atrium",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor2.svg",
+        "sponsor": "",
+        "points": 0,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": true,
+        "isPro": false
+    },
+    {
+        "id": "0344d5b31ada88451a9e5d89058ee03c",
+        "isStaff": false,
+        "name": "Dinner",
+        "description": "Gather, feast, and take your rest. You\u2019ll need full hearts to face your quest.",
+        "startTime": 1740877200,
+        "endTime": 1740882600,
+        "eventType": "MEAL",
+        "exp": 0,
+        "locations": [
+            {
+                "description": "Siebel 2nd Floor Atrium",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor2.png",
+        "sponsor": "",
+        "points": 0,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": true,
+        "isPro": false
+    },
+    {
+        "id": "eca6f0305ef18533fe61697acd3e7c3e",
+        "isStaff": false,
+        "name": "Late Night Snacks",
+        "description": "The trials are long, the night is deep, grab a snack\u2014no time for sleep!",
+        "startTime": 1740889800,
+        "endTime": 1740893400,
+        "eventType": "MEAL",
+        "exp": 1740893400,
+        "locations": [
+            {
+                "description": "Siebel 1st Floor",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor1.svg",
+        "sponsor": "",
+        "points": 0,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": true,
+        "isPro": false
+    },
+    {
+        "id": "885761f380c11e2800f2c8f2da70c0ea",
+        "isStaff": false,
+        "name": "The Vault of Athena",
+        "description": "Ten trials await, like heroes of old.\nSolve the puzzles and let glory unfold.",
+        "startTime": 1740859200,
+        "endTime": 1740862800,
+        "eventType": "MINIEVENT",
+        "exp": 1740864600,
+        "locations": [
+            {
+                "description": "Siebel Room 1302",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor1.png",
+        "sponsor": "",
+        "points": 75,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": false,
+        "isPro": false
+    },
+    {
+        "id": "73e6d53f2077bb67c69f6679d0b588cf",
+        "isStaff": false,
+        "name": "Non Technical Skills for Success in Software Engineering",
+        "description": "Even the greatest heroes of Olympus didn\u2019t triumph through strength alone\u2014wisdom, strategy, and collaboration were key to their legends. In the realm of software engineering, writing code is only part of the journey. Join Klaviyo as they unveil the essential non-technical skills that will help you navigate the labyrinth of teamwork, adaptability, and problem-solving.",
+        "startTime": 1740866400,
+        "endTime": 1740870000,
+        "eventType": "SPEAKER",
+        "exp": 1740871800,
+        "locations": [
+            {
+                "description": "Siebel Room 2405",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "",
+        "sponsor": "Klaviyo",
+        "points": 75,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": true,
+        "isPro": false
+    },
+    {
+        "id": "27badc58a7a1b943e653f101fd5ffe0a",
+        "isStaff": false,
+        "name": "Mentor and Judge Social",
+        "description": "Mentors and judges, this night is for you. Mingle and feast with a legendary crew. Relax, unwind with no trials in view.",
+        "startTime": 1740870000,
+        "endTime": 1740873600,
+        "eventType": "OTHER",
+        "exp": 1740875400,
+        "locations": [
+            {
+                "description": "Siebel Room 3401",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "",
+        "sponsor": "",
+        "points": 0,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": false,
+        "isPro": false
+    },
+    {
+        "id": "49583ce0e61961253d6c6c41c74faf75",
+        "isStaff": false,
+        "name": "Code in the Dark",
+        "description": "In the depths of the Underworld, the Fates reveal a fleeting vision\u2014a webpage shrouded in mystery. Armed only with HTML and CSS, can you recreate the lost design, or will your code be doomed to Hades? Step into the arena, defy the gods, and prove your web-crafting prowess!",
+        "startTime": 1740884400,
+        "endTime": 1740888000,
+        "eventType": "MINIEVENT",
+        "exp": 1740889800,
+        "locations": [
+            {
+                "description": "Siebel Room 2405",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor2.png",
+        "sponsor": "Caterpillar",
+        "points": 75,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": false,
+        "isPro": false
+    },
+    {
+        "id": "64276799a23156b5d6e4dec8c445acc8",
+        "isStaff": false,
+        "name": "Hacking Ends \u2013 Submission Deadline",
+        "description": "Your quest is coming to an end. Make sure to submit your project to the DevPost before the deadline!",
+        "startTime": 1740920400,
+        "endTime": 1740920400,
+        "eventType": "OTHER",
+        "exp": 1740922200,
+        "locations": [],
+        "isAsync": false,
+        "mapImageUrl": "",
+        "sponsor": "",
+        "points": 0,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": false,
+        "isPro": false
+    },
+    {
+        "id": "f37f12ba934043acb7bd599d5cd16a2f",
+        "isStaff": false,
+        "name": "Brunch",
+        "description": "Gather, feast, and take your rest. You\u2019ll need full hearts to finish your quest.",
+        "startTime": 1740934800,
+        "endTime": 1740938400,
+        "eventType": "MEAL",
+        "exp": 0,
+        "locations": [
+            {
+                "description": "Siebel 2nd Floor Atrium",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor2.png",
+        "sponsor": "",
+        "points": 0,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": true,
+        "isPro": false
+    },
+    {
+        "id": "2112cd9844578faecd20dd89af074c13",
+        "isStaff": false,
+        "name": "[ALL ATTENDEES] Project Showcase",
+        "description": "Hackers, step forth and share what you've made. The gods are watching\u2014let your legend be laid. Please arrive by 8:45am.",
+        "startTime": 1740927600,
+        "endTime": 1740934800,
+        "eventType": "OTHER",
+        "exp": 1740936600,
+        "locations": [
+            {
+                "description": "Siebel Room 0216 and 1404",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor1.svg",
+        "sponsor": "",
+        "points": 0,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": false,
+        "isPro": false
+    },
+    {
+        "id": "62ddd06df1403d3f17d78dcc41104834",
+        "isStaff": false,
+        "name": "Closing Ceremony",
+        "description": "The trials are done, your legend unfolds,\nthe gods have watched as fate took hold.\nHeroes rise, their glory bright, as HackOlympus fades into the night.",
+        "startTime": 1740940200,
+        "endTime": 1740945600,
+        "eventType": "OTHER",
+        "exp": 1740945600,
+        "locations": [
+            {
+                "description": "Siebel Room 1404",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor1.png",
+        "sponsor": "",
+        "points": 0,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": false,
+        "isPro": false
+    },
+    {
+        "id": "0c0d6bb39e96b5c8d0989e12f342e26b",
+        "isStaff": false,
+        "name": "WCS's Build Your Own Chatbot Workshop",
+        "description": "Build Your Own Chatbot Workshop: Learn how to use Python libraries such as Hugging Face Transformers and PyTorch to make an interactive chatbot you can incorporate into your project. This workshop is beginner-friendly and features a coding walk-through.",
+        "startTime": 1740862800,
+        "endTime": 1740866400,
+        "eventType": "WORKSHOP",
+        "exp": 0,
+        "locations": [
+            {
+                "description": "Siebel Room 0216",
+                "tags": [],
+                "latitude": 40.113812,
+                "longitude": -88.224937
+            }
+        ],
+        "isAsync": false,
+        "mapImageUrl": "https://raw.githubusercontent.com/HackIllinois/adonix-metadata/refs/heads/main/maps/SiebelFloor0.png",
+        "sponsor": "",
+        "points": 75,
+        "isPrivate": false,
+        "displayOnStaffCheckIn": false,
+        "isPro": false
+    }
+]

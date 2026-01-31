@@ -9,7 +9,6 @@ import PENNANT from "@/public/schedule/icons/pennant.svg";
 import HOURGLASS from "@/public/schedule/icons/hourglass.svg";
 import GREEK_BUILDING from "@/public/schedule/icons/greek-building.svg";
 
-import { getEvents } from "@/util/api";
 import { EventType } from "@/util/types";
 import Head from "next/head";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -19,6 +18,7 @@ import clsx from "clsx";
 import useWindowSize from "@/hooks/use-window-size";
 import Image from "next/image";
 import { EVENT_TIMEZONE } from "@/util/config";
+import EVENTS from "@/modules/events.json";
 
 type ScheduleItemProps = {
     event: EventType;
@@ -160,9 +160,8 @@ const Schedule = () => {
 
     const handleLoadEvents = async () => {
         try {
-            const newEvents = await getEvents();
             setEvents(
-                newEvents.map(event => {
+                EVENTS.map(event => {
                     return {
                         ...event,
                         day: moment(event.startTime * 1000)
